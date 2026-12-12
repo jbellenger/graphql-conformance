@@ -1,0 +1,241 @@
+{
+  "id": "134ea11f-8536-474a-96fc-91e33ba8b6a5",
+  "timestamp": "2026-12-12T04:55:29.044Z",
+  "referenceImplId": "graphql-js-17",
+  "implIds": [
+    "graphql-js-17",
+    "grafast",
+    "graphql-java",
+    "viaduct",
+    "graphql-go",
+    "graphql-php",
+    "graphql-core",
+    "graphql-ruby",
+    "hot-chocolate",
+    "graphql-dotnet",
+    "async-graphql",
+    "absinthe",
+    "gqlgen",
+    "juniper",
+    "lacinia"
+  ],
+  "excluded": 0,
+  "resultsByImpl": {
+    "graphql-js-17": {
+      "implId": "graphql-js-17",
+      "total": 2816,
+      "passed": 2816,
+      "failed": 0,
+      "errored": 0,
+      "falloutAfter": null,
+      "results": []
+    },
+    "grafast": {
+      "implId": "grafast",
+      "total": 180,
+      "passed": 170,
+      "failed": 0,
+      "errored": 10,
+      "falloutAfter": 180,
+      "results": []
+    },
+    "graphql-java": {
+      "implId": "graphql-java",
+      "total": 2816,
+      "passed": 2816,
+      "failed": 0,
+      "errored": 0,
+      "falloutAfter": null,
+      "results": []
+    },
+    "viaduct": {
+      "implId": "viaduct",
+      "total": 2816,
+      "passed": 2816,
+      "failed": 0,
+      "errored": 0,
+      "falloutAfter": null,
+      "results": []
+    },
+    "graphql-go": {
+      "implId": "graphql-go",
+      "total": 47,
+      "passed": 37,
+      "failed": 10,
+      "errored": 0,
+      "falloutAfter": 47,
+      "results": []
+    },
+    "graphql-php": {
+      "implId": "graphql-php",
+      "total": 710,
+      "passed": 700,
+      "failed": 0,
+      "errored": 10,
+      "falloutAfter": 710,
+      "results": []
+    },
+    "graphql-core": {
+      "implId": "graphql-core",
+      "total": 180,
+      "passed": 170,
+      "failed": 0,
+      "errored": 10,
+      "falloutAfter": 180,
+      "results": []
+    },
+    "graphql-ruby": {
+      "implId": "graphql-ruby",
+      "total": 40,
+      "passed": 30,
+      "failed": 10,
+      "errored": 0,
+      "falloutAfter": 40,
+      "results": []
+    },
+    "hot-chocolate": {
+      "implId": "hot-chocolate",
+      "total": 2816,
+      "passed": 2816,
+      "failed": 0,
+      "errored": 0,
+      "falloutAfter": null,
+      "results": []
+    },
+    "graphql-dotnet": {
+      "implId": "graphql-dotnet",
+      "total": 2816,
+      "passed": 2816,
+      "failed": 0,
+      "errored": 0,
+      "falloutAfter": null,
+      "results": []
+    },
+    "async-graphql": {
+      "implId": "async-graphql",
+      "total": 15,
+      "passed": 5,
+      "failed": 10,
+      "errored": 0,
+      "falloutAfter": 15,
+      "results": []
+    },
+    "absinthe": {
+      "implId": "absinthe",
+      "total": 2816,
+      "passed": 2810,
+      "failed": 3,
+      "errored": 3,
+      "falloutAfter": null,
+      "results": []
+    },
+    "gqlgen": {
+      "implId": "gqlgen",
+      "total": 2816,
+      "passed": 2816,
+      "failed": 0,
+      "errored": 0,
+      "falloutAfter": null,
+      "results": []
+    },
+    "juniper": {
+      "implId": "juniper",
+      "total": 201,
+      "passed": 191,
+      "failed": 10,
+      "errored": 0,
+      "falloutAfter": 201,
+      "results": []
+    },
+    "lacinia": {
+      "implId": "lacinia",
+      "total": 12,
+      "passed": 2,
+      "failed": 0,
+      "errored": 10,
+      "falloutAfter": 12,
+      "results": []
+    }
+  },
+  "_conformerMeta": {
+    "corpusFingerprint": "20ae5ba3342a209dc60cfc51ffcc2621ba0111fdb31a88d11ec716011e61cb0b",
+    "runnableCount": 2816,
+    "implMeta": {
+      "graphql-js-17": {
+        "imageDigest": "sha256:24260428c87559b35c1347bea66ed358158bc81df3d8dc8deca0feec163c4771",
+        "version": "17.1.0",
+        "versionUrl": "https://github.com/graphql/graphql-js/releases/tag/v17.1.0"
+      },
+      "grafast": {
+        "imageDigest": "sha256:d087e451df3ff7a106674704efdbcba3cdfd0aeff1bff110dd67bbfb8417c62b",
+        "version": "1.2.2",
+        "versionUrl": "https://github.com/graphile/crystal/releases/tag/grafast@1.2.2"
+      },
+      "graphql-java": {
+        "imageDigest": "sha256:0292659fbcf5e254279e622b3ad5481885bf68e820b0f2d7a7d8a9b5b67bcca1",
+        "version": "26.2",
+        "versionUrl": "https://github.com/graphql-java/graphql-java/releases/tag/v26.2"
+      },
+      "viaduct": {
+        "imageDigest": "sha256:2f674957c7a4f6d294a750fe773c340ed6d299f33a33d11fed5716226e79a997",
+        "version": "2.0.0",
+        "versionUrl": "https://github.com/airbnb/viaduct/releases/tag/v2.0.0"
+      },
+      "graphql-go": {
+        "imageDigest": "sha256:b51037c79045e16e5d70111d04a2a48ba1e16ca2d629732d411231fa3c5e5cd9",
+        "version": "0.8.1",
+        "versionUrl": "https://github.com/graphql-go/graphql/releases/tag/v0.8.1"
+      },
+      "graphql-php": {
+        "imageDigest": "sha256:cc93da1450d3043d0f3253da7e36613003298ad437d9c420ac66a60252b6a6f1",
+        "version": "15.39.0",
+        "versionUrl": "https://github.com/webonyx/graphql-php/releases/tag/v15.39.0"
+      },
+      "graphql-core": {
+        "imageDigest": "sha256:27cf64c853e0a3b9bdae4dc4ef6bbd273288dc15e4bab8f82f7e52e98a3000ce",
+        "version": "3.2.14",
+        "versionUrl": "https://github.com/graphql-python/graphql-core/releases/tag/v3.2.14"
+      },
+      "graphql-ruby": {
+        "imageDigest": "sha256:72e87b74bcbbc29098feb106ef9c314549b8a23bfcf962e4de71a848ebaaf044",
+        "version": "2.6.16",
+        "versionUrl": "https://github.com/rmosolgo/graphql-ruby/releases/tag/v2.6.16"
+      },
+      "hot-chocolate": {
+        "imageDigest": "sha256:69428629e5c4f57bbbfae44c8bfd3638f0e654ecc237feaafb49abeefd363d40",
+        "version": "16.8.1",
+        "versionUrl": "https://github.com/ChilliCream/graphql-platform/releases/tag/16.8.1"
+      },
+      "graphql-dotnet": {
+        "imageDigest": "sha256:cc700db655f9628513c69a5df19f4ba2e8a3b006285aece3d4580793c2b723d4",
+        "version": "8.8.5",
+        "versionUrl": "https://github.com/graphql-dotnet/graphql-dotnet/releases/tag/8.8.5"
+      },
+      "async-graphql": {
+        "imageDigest": "sha256:06a193db130776fa1ba2a26402988c45723c698a96787c106b773d4d7a4a00d3",
+        "version": "8.0.0-rc.5",
+        "versionUrl": "https://crates.io/crates/async-graphql/8.0.0-rc.5"
+      },
+      "absinthe": {
+        "imageDigest": "sha256:7c874cd197aaf4e0c7f4439356936a0434e80731f8b78766542c873da49eb3f6",
+        "version": "1.14.1",
+        "versionUrl": "https://github.com/absinthe-graphql/absinthe/releases/tag/v1.14.1"
+      },
+      "gqlgen": {
+        "imageDigest": "sha256:37432e945b505094b05b3c64a1ade9a63ad28327f4fd8e3e5da64ac595401420",
+        "version": "0.17.98",
+        "versionUrl": "https://github.com/99designs/gqlgen/releases/tag/v0.17.98"
+      },
+      "juniper": {
+        "imageDigest": "sha256:9d2ac6e9c85e6856e872fbf0817694edc6be703d8ad3234bae52228832b58390",
+        "version": "0.17.1",
+        "versionUrl": "https://github.com/graphql-rust/juniper/releases/tag/juniper-v0.17.1"
+      },
+      "lacinia": {
+        "imageDigest": "sha256:11515889cda4aa3b2ec44d230f92a83c41b7a1dbbab766577fb9ed25134390f6",
+        "version": "1.3.0",
+        "versionUrl": "https://github.com/walmartlabs/lacinia/releases/tag/1.3.0"
+      }
+    }
+  }
+}
